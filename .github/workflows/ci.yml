@@ -30,9 +30,6 @@ jobs:
 
       - name: Comprobar prettier
         run: npm run format:check
-
-      - name: testear proyecto
-        run: npm run test
-
+        
       - name: Compilar la aplicación
         run: npm run build

@@ -20,10 +20,19 @@ jobs:
       - name: Configurar Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: '24'
+          node-version: "24"
 
       - name: Instalar dependencias
         run: npm install
+        
+      - name: Testear codigo
+        run: npm run test
+
+      - name: Revisar el código con ESLint
+        run: npm run lint
+
+      - name: Comprobar prettier
+        run: npm run format:check
 
       - name: Compilar la aplicación
         run: npm run build

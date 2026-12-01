@@ -24,12 +24,12 @@ jobs:
 
       - name: Instalar dependencias
         run: npm install
+        
+      - name: Testear codigo
+        run: npm run test
 
       - name: Revisar el código con ESLint
         run: npm run lint
-
-      - name: Testear codigo
-        run: npm run test
 
       - name: Comprobar prettier
         run: npm run format:check

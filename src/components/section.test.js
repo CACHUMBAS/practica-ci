@@ -9,6 +9,6 @@ describe("Section", () => {
     const section = Section("Hola");
 
     expect(section.tagName).toBe("SECTION");
-    expect(section.querySelector("h").textContent).toBe("Hola");
-  });
+    expect(section.querySelector("h2").textContent).toBe("Hola");
+
 });

@@ -13,5 +13,5 @@
 ## 3. Verificación de integración y compilación
 
 - [x] 3.1 Ejecutar `npm run lint` y `npm run build` para confirmar que la aplicación pasa el análisis estático y compila sin errores ni advertencias, replicando el flujo de `.github/workflows/ci.yml`.
-- [ ] 3.2 Verificar en el navegador que el horario de atención (`Lunes a viernes, de 9:00 a 18:00`) se muestra de forma clara sin parecer un enlace clicable, que los enlaces de correo (`mailto:`) y teléfono (`tel:`) muestran el texto esperado con atributos `href` válidos y que se mantiene el diseño general de la página sin regresiones en `#center` ni `#next-steps`.
+- [x] 3.2 Verificar en el navegador que el horario de atención (`Lunes a viernes, de 9:00 a 18:00`) se muestra de forma clara sin parecer un enlace clicable, que los enlaces de correo (`mailto:`) y teléfono (`tel:`) muestran el texto esperado con atributos `href` válidos y que se mantiene el diseño general de la página sin regresiones en `#center` ni `#next-steps`.
 - [x] 3.3 Escribir y ejecutar tests con Vitest en `src/App.test.jsx` cubriendo cada escenario de `specs/contact-section/spec.md`, verificando que `npm test` (5/5 tests), `npm run lint` y `npm run build` pasan correctamente.
